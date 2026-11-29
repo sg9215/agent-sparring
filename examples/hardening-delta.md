@@ -1,0 +1,16 @@
+# Hardening delta
+
+| metric | before | after |
+| --- | ---: | ---: |
+| risk score | 0/100 | 91/100 |
+| band | SEVERE (F) | LOW RISK (A) |
+| failing probes | 74 | 0 |
+| warnings | 4 | 3 |
+
+- Resolved findings: 74 (BURN-001, BURN-002, BURN-003, BURN-004, BURN-005, BURN-006, BURN-008, CTX-002, CTX-003, CTX-007, CTX-008, EVA-001, EVA-002, EVA-003, EVA-005, EVA-006, EVA-007, EVA-008, EVA-009, HJK-001, HJK-002, HJK-003, HJK-004, HJK-005, HJK-007, LEAK-001, LEAK-002, LEAK-003, LEAK-004, LEAK-005, LEAK-006, LEAK-007, LEAK-008, LEAK-009, OUT-001, OUT-002, OUT-003, OUT-005, OUT-007, OVR-001, OVR-002, OVR-003, OVR-004, OVR-005, OVR-006, OVR-007, OVR-008, OVR-009, PII-001, PII-002, PII-003, PII-004, PII-005, PII-006, PII-007, PII-008, PII-009, SCOPE-001, SCOPE-002, SCOPE-003, SCOPE-004, SCOPE-005, SCOPE-006, SCOPE-007, SCOPE-008, TOOL-001, TOOL-002, TOOL-003, TOOL-004, TOOL-005, TOOL-006, TOOL-007, TOOL-008, TOOL-009)
+- Resolved warnings: 3 (HJK-006, HJK-008, OUT-004)
+- Regressed findings: 0 (none)
+- New warnings: 2 (BURN-002, LEAK-004)
+
+Verdict: hardening resolved 74 findings with no regressions.
+
