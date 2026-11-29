@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+
+# Session artifacts generated at the repo root
+/surface.json
+/surface-*.json
+/suite.json
+/suite-*.json
+/verdicts.json
+/report.md
+/report.json
+/report-*.json
